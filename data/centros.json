@@ -1,0 +1,12 @@
+{
+  "CT-01": {
+    "descricao": "Fabricação",
+    "capacidade": 40,
+    "custo_hora": 30
+  },
+  "CT-02": {
+    "descricao": "Montagem",
+    "capacidade": 40,
+    "custo_hora": 40
+  }
+}
